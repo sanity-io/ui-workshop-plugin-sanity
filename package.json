@@ -36,13 +36,14 @@
     "test": "run-s pkg:check",
     "watch": "pkg watch --strict"
   },
-  "dependencies": {},
+  "dependencies": {
+    "@sanity/ui": "^3"
+  },
   "devDependencies": {
     "@commitlint/config-conventional": "^17.4.3",
     "@sanity/pkg-utils": "^2.2.5",
     "@sanity/semantic-release-preset": "^4.0.0",
     "@sanity/icons": "^3.7.0",
-    "@sanity/ui": "^3.1.11",
     "@sanity/ui-workshop": "^3.4.0",
     "@types/node": "^24.10.1",
     "@types/react": "^19.2.5",
@@ -72,7 +73,6 @@
     "typescript": "5.3.3"
   },
   "peerDependencies": {
-    "@sanity/ui": "^3",
     "@sanity/ui-workshop": "^3",
     "react": "^18.3 || ^19",
     "sanity": "^4 || ^5.0.0",
